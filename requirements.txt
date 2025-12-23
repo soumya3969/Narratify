@@ -1,0 +1,4 @@
+PyMuPDF>=1.23.0
+pyttsx3>=2.90
+gTTS>=2.4.0
+pygame>=2.5.0
